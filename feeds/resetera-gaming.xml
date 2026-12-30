@@ -3,120 +3,263 @@
   <channel>
     <title>Gaming Forum</title>
     <description>The latest video game news, discussions, announcements, industry gossip, sales figures, bargains and reviews. The pulse of the gaming industry.</description>
-    <pubDate>Wed, 30 Dec 2026 02:10:31 +0000</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 02:10:31 +0000</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 09:49:17 +0000</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:49:17 +0000</lastBuildDate>
     <generator>ResetEra</generator>
     <link>https://www.resetera.com/</link>
     <atom:link rel="self" type="application/rss+xml" href="https://www.resetera.com/forums/gaming-forum.7/index.rss"/>
     <item>
-      <title>Steam Best Sellers of 2026</title>
-      <pubDate>Wed, 30 Dec 2026 02:09:57 +0000</pubDate>
-      <link>https://www.resetera.com/threads/steam-best-sellers-of-2026.1724861/</link>
-      <guid isPermaLink="false">1724861</guid>
-      <author>invalid@example.com (-Tetsuo-)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>-Tetsuo-</dc:creator>
-      <content:encoded><![CDATA[https://store.steampowered.com/charts/bestofyear/2026 Here are the overall highest revenue of the year Marathon making it to Gold is legit shocking to me. New Releases only, but still.]]></content:encoded>
-      <slash:comments>82</slash:comments>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI officially has the third most GOTY awards ever in a given year</title>
-      <pubDate>Wed, 30 Dec 2026 02:09:56 +0000</pubDate>
-      <link>https://www.resetera.com/threads/grand-theft-auto-vi-officially-has-the-third-most-goty-awards-ever-in-a-given-year.1724705/</link>
-      <guid isPermaLink="false">1724705</guid>
-      <author>invalid@example.com (Neat)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Neat</dc:creator>
-      <content:encoded><![CDATA[Thanks to Angie for compiling the data on this. GTA VI is currently (at the time of writing this thread) sitting at 352 GOTY awards out of a possible 436, which means 80.7% of all awards were given to this game. This means that not only does it have the 3rd highest overall in terms of award count, but it's also 2nd highest in terms of ratio of wins in a respective year. Really impressive stuff. Here are the numbers: Clair Obscur: Expedition 33 (Sandfall Interactive) - 517... Read more]]></content:encoded>
-      <slash:comments>237</slash:comments>
-    </item>
-    <item>
-      <title>What’s the most shameful unplayed game in your backlog?</title>
-      <pubDate>Wed, 30 Dec 2026 02:09:55 +0000</pubDate>
-      <link>https://www.resetera.com/threads/what%E2%80%99s-the-most-shameful-unplayed-game-in-your-backlog.1724645/</link>
-      <guid isPermaLink="false">1724645</guid>
-      <author>invalid@example.com (jinxFMRL)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>jinxFMRL</dc:creator>
-      <content:encoded><![CDATA[Bonus points if you bought it new, if it's still in the plastic, or if it has a metacritic of 85 or higher. Double points if you have had it for a year of longer. Triple points if you're still lying to yourself that you're gonna get around to it. Don't ask me to explain why I've played Kingdom Hearts 3 again on my third console instead of playing the Ocarina of Time Remake.]]></content:encoded>
-      <slash:comments>141</slash:comments>
-    </item>
-    <item>
-      <title>Better Training Montage: 007 or GTAVI?</title>
-      <pubDate>Wed, 30 Dec 2026 02:06:42 +0000</pubDate>
-      <link>https://www.resetera.com/threads/better-training-montage-007-or-gtavi.1725017/</link>
-      <guid isPermaLink="false">1725017</guid>
-      <author>invalid@example.com (Dunkacinno)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Dunkacinno</dc:creator>
-      <content:encoded><![CDATA[View: https://youtu.be/7gNjeadYcbg? View: https://youtu.be/0L-oB0Aiy3g? Funny that we get two AAA games this year with a training montage I like First Light's training montage at the time and thought it was cool that the game could instantly cut gameplay sequences like that. Then GTA came along and dropped this banger of a montage that was so fitting for the story at that point.]]></content:encoded>
-      <slash:comments>61</slash:comments>
-    </item>
-    <item>
-      <title>Fellow ADHD sufferers and low attention span gamers, how do you manage to game more often if time isn't an issue?</title>
-      <pubDate>Wed, 30 Dec 2026 02:05:14 +0000</pubDate>
-      <link>https://www.resetera.com/threads/fellow-adhd-sufferers-and-low-attention-span-gamers-how-do-you-manage-to-game-more-often-if-time-isnt-an-issue.1725029/</link>
-      <guid isPermaLink="false">1725029</guid>
-      <author>invalid@example.com (Kopite)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Kopite</dc:creator>
-      <content:encoded><![CDATA[As a child all the way up to early college long gaming sessions were a breeze. Now the thought of starting a game is almost a turn off due to how much time it'll take. I mostly game on PC so it's even worse, it's almost muscle memory for me now to open up a couple of extra tabs to Reddit and ERA, maybe a little Youtube. When the game gets going I can usually stick with it for at least an hour (easy alt+tab access is still a problem), but the biggest hurdle is just starting it. I've thought... Read more]]></content:encoded>
-      <slash:comments>14</slash:comments>
-    </item>
-    <item>
       <title>Triangle Strategy is so Underrated, and the best of the HD-2D games imo</title>
-      <pubDate>Wed, 30 Dec 2026 02:04:18 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 09:48:44 +0000</pubDate>
       <link>https://www.resetera.com/threads/triangle-strategy-is-so-underrated-and-the-best-of-the-hd-2d-games-imo.1724840/</link>
       <guid isPermaLink="false">1724840</guid>
       <author>invalid@example.com (Chumtrios)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
       <dc:creator>Chumtrios</dc:creator>
       <content:encoded><![CDATA[So, after completing fortune's weave , I had an itch for strategy rpgs, looked everywhere for a game that could bring that feeling of a deep gameplay system and satisfactory team building. Lo and Behold, this game has me hooked like no other on the genre. First, the great political drama and characters compared to something like Fire emblem feels amazing, nothing against fire emblem but those characters felt human, the little events that play in between battles are amazing. Their deep... Read more]]></content:encoded>
-      <slash:comments>106</slash:comments>
+      <slash:comments>141</slash:comments>
+    </item>
+    <item>
+      <title>Meccha Chameleon has sold 22,092,627 units, more updates planned for next year</title>
+      <pubDate>Wed, 30 Dec 2026 09:47:23 +0000</pubDate>
+      <link>https://www.resetera.com/threads/meccha-chameleon-has-sold-22-092-627-units-more-updates-planned-for-next-year.1725089/</link>
+      <guid isPermaLink="false">1725089</guid>
+      <author>invalid@example.com (--R)</author>
+      <category domain="https://www.resetera.com/forums/sales-ccu.55/"><![CDATA[Sales/CCU]]></category>
+      <dc:creator>--R</dc:creator>
+      <content:encoded><![CDATA[View: https://bsky.app/profile/denfaminicogame.bsky.social/post/3n5usypfibi25 https://x.com/lemorion1224/status/2138170690805379141]]></content:encoded>
+      <slash:comments>5</slash:comments>
+    </item>
+    <item>
+      <title>Anyone else feel like GTA 6 is a comfy game for them?</title>
+      <pubDate>Wed, 30 Dec 2026 09:46:38 +0000</pubDate>
+      <link>https://www.resetera.com/threads/anyone-else-feel-like-gta-6-is-a-comfy-game-for-them.1724690/</link>
+      <guid isPermaLink="false">1724690</guid>
+      <author>invalid@example.com (TheAbsolution)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>TheAbsolution</dc:creator>
+      <content:encoded><![CDATA[Is it just me that finds this game like, comfortable to live in and play around in? It's just nice to hop on and play it for a few hours, just hitting up spots to rob with Lucia or get a gym workout in for the day? like...it's just a complete world and I love it. Anyone else feel the same way? I never thought GTA would be like a comfort game for me like American Truck Sim or The Sims would be like for me but...yeah, it's great <3 Thoughts?]]></content:encoded>
+      <slash:comments>110</slash:comments>
+    </item>
+    <item>
+      <title>Better Training Montage: 007 or GTAVI?</title>
+      <pubDate>Wed, 30 Dec 2026 09:45:03 +0000</pubDate>
+      <link>https://www.resetera.com/threads/better-training-montage-007-or-gtavi.1725017/</link>
+      <guid isPermaLink="false">1725017</guid>
+      <author>invalid@example.com (Dunkacinno)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Dunkacinno</dc:creator>
+      <content:encoded><![CDATA[View: https://youtu.be/7gNjeadYcbg? View: https://youtu.be/0L-oB0Aiy3g? Funny that we get two AAA games this year with a training montage I like First Light's training montage at the time and thought it was cool that the game could instantly cut gameplay sequences like that. Then GTA came along and dropped this banger of a montage that was so fitting for the story at that point.]]></content:encoded>
+      <slash:comments>95</slash:comments>
+    </item>
+    <item>
+      <title>What are some games that went from being well received to most thinking it was poor later on.</title>
+      <pubDate>Wed, 30 Dec 2026 09:44:22 +0000</pubDate>
+      <link>https://www.resetera.com/threads/what-are-some-games-that-went-from-being-well-received-to-most-thinking-it-was-poor-later-on.1724543/</link>
+      <guid isPermaLink="false">1724543</guid>
+      <author>invalid@example.com (nsilvias)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>nsilvias</dc:creator>
+      <content:encoded><![CDATA[Don't turn this into a FF16 thread The Outer Worlds always comes to mind. Ppl were like lol Bethesda sucks Obsidian rules when this came out and now most seem to not like it now. The Sequel doesnt seem to have generated much discussion.]]></content:encoded>
+      <slash:comments>188</slash:comments>
+    </item>
+    <item>
+      <title>LTTP: Onimusha: Way of the Sword (AKA The closest any game has come to Asura's Wrath since 2012)</title>
+      <pubDate>Wed, 30 Dec 2026 09:35:49 +0000</pubDate>
+      <link>https://www.resetera.com/threads/lttp-onimusha-way-of-the-sword-aka-the-closest-any-game-has-come-to-asuras-wrath-since-2012.1725077/</link>
+      <guid isPermaLink="false">1725077</guid>
+      <author>invalid@example.com (MadLaughter)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>MadLaughter</dc:creator>
+      <content:encoded><![CDATA[Just rolled credits on the game after getting it as a bday gift, and holy shit what a good time. Musashi is an incredible protagonist. Well voiced, animated, designed.. has any main char in a game in recent memory had this much swagger? The game's boss fights are best-in-class, cinematic AF while also threading the challenge/fun needle. Shout out to Ganryu, who had me doing the lean-forward-diagram meme every time he showed up on screen. That goes double for Yoshitsune. The open... Read more]]></content:encoded>
+      <slash:comments>9</slash:comments>
+    </item>
+    <item>
+      <title>Steam Best Sellers of 2026</title>
+      <pubDate>Wed, 30 Dec 2026 09:34:41 +0000</pubDate>
+      <link>https://www.resetera.com/threads/steam-best-sellers-of-2026.1724861/</link>
+      <guid isPermaLink="false">1724861</guid>
+      <author>invalid@example.com (-Tetsuo-)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>-Tetsuo-</dc:creator>
+      <content:encoded><![CDATA[https://store.steampowered.com/charts/bestofyear/2026 Here are the overall highest revenue of the year Marathon making it to Gold is legit shocking to me. New Releases only, but still.]]></content:encoded>
+      <slash:comments>110</slash:comments>
+    </item>
+    <item>
+      <title>Grand Theft Auto VI officially has the third most GOTY awards ever in a given year</title>
+      <pubDate>Wed, 30 Dec 2026 09:17:29 +0000</pubDate>
+      <link>https://www.resetera.com/threads/grand-theft-auto-vi-officially-has-the-third-most-goty-awards-ever-in-a-given-year.1724705/</link>
+      <guid isPermaLink="false">1724705</guid>
+      <author>invalid@example.com (Neat)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Neat</dc:creator>
+      <content:encoded><![CDATA[Thanks to Angie for compiling the data on this. GTA VI is currently (at the time of writing this thread) sitting at 352 GOTY awards out of a possible 436, which means 80.7% of all awards were given to this game. This means that not only does it have the 3rd highest overall in terms of award count, but it's also 2nd highest in terms of ratio of wins in a respective year. Really impressive stuff. Here are the numbers: Clair Obscur: Expedition 33 (Sandfall Interactive) - 517... Read more]]></content:encoded>
+      <slash:comments>264</slash:comments>
+    </item>
+    <item>
+      <title>What should Capcom learn from modern RE games? (Feedback for upcoming RE:Veronica)</title>
+      <pubDate>Wed, 30 Dec 2026 09:11:59 +0000</pubDate>
+      <link>https://www.resetera.com/threads/what-should-capcom-learn-from-modern-re-games-feedback-for-upcoming-re-veronica.1724753/</link>
+      <guid isPermaLink="false">1724753</guid>
+      <author>invalid@example.com (tasosbsbv)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>tasosbsbv</dc:creator>
+      <content:encoded><![CDATA[With Requiem almost being released for 1 year, there's been much conversation about it's shortcomings. Veronica is rumoured to be internally delayed because of RE9's feedback with more effort, supposedly, to be given to the semi open world structure and narrative of Veronica. What feedback would you personally give in order for Veronica to be a 10/10 Resident Evil game? Personal wishes: 1) Hard difficulty should be chosen from the start (An insanity type of difficulty for those who want to... Read more]]></content:encoded>
+      <slash:comments>112</slash:comments>
+    </item>
+    <item>
+      <title>What poorly received games do you think will undergo a positive retrospective reappraisal?</title>
+      <pubDate>Wed, 30 Dec 2026 09:02:16 +0000</pubDate>
+      <link>https://www.resetera.com/threads/what-poorly-received-games-do-you-think-will-undergo-a-positive-retrospective-reappraisal.1724561/</link>
+      <guid isPermaLink="false">1724561</guid>
+      <author>invalid@example.com (ClemenGOAT)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>ClemenGOAT</dc:creator>
+      <content:encoded><![CDATA[I've been thinking about this in relation to Insomniac's Wolverine and whether it'll be viewed more favourably in five or ten years. Games like The Order: 1886 and Ryse: Son of Rome seem to have developed a more appreciative audience over time. Interestingly, some of the things they were criticised for at launch, such as their short length and linear structure, are now qualities people actively seek out in an industry increasingly dominated by bloated open worlds and live-service games. I... Read more]]></content:encoded>
+      <slash:comments>169</slash:comments>
+    </item>
+    <item>
+      <title>Break the Targets (Melee) goes hard</title>
+      <pubDate>Wed, 30 Dec 2026 08:21:05 +0000</pubDate>
+      <link>https://www.resetera.com/threads/break-the-targets-melee-goes-hard.1725074/</link>
+      <guid isPermaLink="false">1725074</guid>
+      <author>invalid@example.com (entremet)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>entremet</dc:creator>
+      <content:encoded><![CDATA[View: https://youtu.be/O4VYCC0qbSo?si=2YeiL5s6QH3CCHYs Been ages since I played this game and I haven't listened to this track in ages, but such a good soundtrack. Reminds me of Sonic music btw. Please put this on Nintendo Music.]]></content:encoded>
+      <slash:comments>19</slash:comments>
     </item>
     <item>
       <title>[Digital Foundary] Base PS5 QSSR (AI upscaler) analyzed in Control Resonant, No Man’s Sky and Spider Man 2</title>
-      <pubDate>Wed, 30 Dec 2026 02:02:47 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:10:45 +0000</pubDate>
       <link>https://www.resetera.com/threads/digital-foundary-base-ps5-qssr-ai-upscaler-analyzed-in-control-resonant-no-man%E2%80%99s-sky-and-spider-man-2.1724930/</link>
       <guid isPermaLink="false">1724930</guid>
       <author>invalid@example.com (lowhighkang_LHK)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
       <dc:creator>lowhighkang_LHK</dc:creator>
       <content:encoded><![CDATA[Though not as effective as other AI upscalers like DLSS or PSSR - the results as shown by DF are very good for a system (base ps5) not originally designed to handle AI tools. FF7 rebirth at 60 fps would greatly benefit. Other games like Arc Raiders will receive QSSR update soon as it seems more and more games will receive support. View: https://youtu.be/bJOCy5eqIOo?is=ISxJPF3EoCzIR9TP The improvements seem pretty substantial. QSSR must be turned on in the options menu for certain games... Read more]]></content:encoded>
-      <slash:comments>61</slash:comments>
+      <slash:comments>70</slash:comments>
     </item>
     <item>
-      <title>I will finish Metroid games I didn't play until Ravenous releases. Wanna join?</title>
-      <pubDate>Wed, 30 Dec 2026 01:57:42 +0000</pubDate>
-      <link>https://www.resetera.com/threads/i-will-finish-metroid-games-i-didnt-play-until-ravenous-releases-wanna-join.1724591/</link>
-      <guid isPermaLink="false">1724591</guid>
-      <author>invalid@example.com (Wiserus)</author>
+      <title>I have replayed almost all of Classic Mega Man</title>
+      <pubDate>Wed, 30 Dec 2026 08:08:09 +0000</pubDate>
+      <link>https://www.resetera.com/threads/i-have-replayed-almost-all-of-classic-mega-man.1724876/</link>
+      <guid isPermaLink="false">1724876</guid>
+      <author>invalid@example.com (Uzumaki Goku)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Wiserus</dc:creator>
-      <content:encoded><![CDATA[I'm very excited for Ravenous. So much so that I bought a used copy of Dread last year and played it, even though I never finished a Metroid game before. I played Super Metroid on NSO but dropped it despite loving it. Thx to the Ravenous Hype check thread , I was reminded how close we are to the release day. And now I'm planning on finishing every 2D entry on NSO I didn't play or finish until Ravenous. So that is: Metroid: Zero Mission Metroid II: Samus Returns Super... Read more]]></content:encoded>
-      <slash:comments>32</slash:comments>
+      <dc:creator>Uzumaki Goku</dc:creator>
+      <content:encoded><![CDATA[Just finished Bass play through of Mega Man 10. Will be starting Mega Man 11 tomorrow and I'll be done. I admit I didn't do the GB games or Mega Man & Bass (why that wasn't on Legacy Collection 2 I will never know) Overall, while mechanically I prefer the X series to the Classic series, I will admit there's no game in the mainline numbered classic series that I dislike which is more than I can say for X6 and X7 which are just terrible games. So I'd say the X series has higher highs than... Read more]]></content:encoded>
+      <slash:comments>36</slash:comments>
+    </item>
+    <item>
+      <title>Favorite Spinoff in the last years?</title>
+      <pubDate>Wed, 30 Dec 2026 07:56:05 +0000</pubDate>
+      <link>https://www.resetera.com/threads/favorite-spinoff-in-the-last-years.1724984/</link>
+      <guid isPermaLink="false">1724984</guid>
+      <author>invalid@example.com (Platy)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Platy</dc:creator>
+      <content:encoded><![CDATA[Sometimes it feels like a good spinoff is a lost Art. The opinion that Shaolin Monks is actually the best Mortal Kombat game is a pretty common one So I ask you, ERA, what is your favorite spinoff released recently? Like lets try "since 2020" as our cutoff list And for reference of this thread, lets not consider Mario a spinoff of Donkey Kong for the sake of thread diversity =P]]></content:encoded>
+      <slash:comments>26</slash:comments>
     </item>
     <item>
       <title>LTTP: What makes a Silent Hill game?  |  At an Opencritic rating of 80, Townfall is underrated.</title>
-      <pubDate>Wed, 30 Dec 2026 01:53:10 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 06:26:14 +0000</pubDate>
       <link>https://www.resetera.com/threads/lttp-what-makes-a-silent-hill-game-at-an-opencritic-rating-of-80-townfall-is-underrated.1724900/</link>
       <guid isPermaLink="false">1724900</guid>
       <author>invalid@example.com (Robin)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
       <dc:creator>Robin</dc:creator>
       <content:encoded><![CDATA[I will start with a warning that my experience with Silent Hill to this point consists of the first three games, f, and the remake. I'm minutes away from rolling the credits and my impression of Townfall is that it's absolutely fantastic. There are some deviations from tradition, but by and large everything that I expect Silent Hill to be is here. To the point I have trouble understanding why it wasn't received quite as well as Silent Hill f, a game far more different than it's... Read more]]></content:encoded>
-      <slash:comments>65</slash:comments>
+      <slash:comments>75</slash:comments>
+    </item>
+    <item>
+      <title>I will finish Metroid games I didn't play until Ravenous releases. Wanna join?</title>
+      <pubDate>Wed, 30 Dec 2026 06:25:03 +0000</pubDate>
+      <link>https://www.resetera.com/threads/i-will-finish-metroid-games-i-didnt-play-until-ravenous-releases-wanna-join.1724591/</link>
+      <guid isPermaLink="false">1724591</guid>
+      <author>invalid@example.com (Wiserus)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Wiserus</dc:creator>
+      <content:encoded><![CDATA[I'm very excited for Ravenous. So much so that I bought a used copy of Dread last year and played it, even though I never finished a Metroid game before. I played Super Metroid on NSO but dropped it despite loving it. Thx to the Ravenous Hype check thread , I was reminded how close we are to the release day. And now I'm planning on finishing every 2D entry on NSO I didn't play or finish until Ravenous. So that is: Metroid: Zero Mission Metroid II: Samus Returns Super... Read more]]></content:encoded>
+      <slash:comments>45</slash:comments>
+    </item>
+    <item>
+      <title>What’s the most shameful unplayed game in your backlog?</title>
+      <pubDate>Wed, 30 Dec 2026 05:05:38 +0000</pubDate>
+      <link>https://www.resetera.com/threads/what%E2%80%99s-the-most-shameful-unplayed-game-in-your-backlog.1724645/</link>
+      <guid isPermaLink="false">1724645</guid>
+      <author>invalid@example.com (jinxFMRL)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>jinxFMRL</dc:creator>
+      <content:encoded><![CDATA[Bonus points if you bought it new, if it's still in the plastic, or if it has a metacritic of 85 or higher. Double points if you have had it for a year of longer. Triple points if you're still lying to yourself that you're gonna get around to it. Don't ask me to explain why I've played Kingdom Hearts 3 again on my third console instead of playing the Ocarina of Time Remake.]]></content:encoded>
+      <slash:comments>161</slash:comments>
+    </item>
+    <item>
+      <title>Gundam Battle Operation 2 announces end of service and deploys ∀ Gundam</title>
+      <pubDate>Wed, 30 Dec 2026 04:55:19 +0000</pubDate>
+      <link>https://www.resetera.com/threads/gundam-battle-operation-2-announces-end-of-service-and-deploys-%E2%88%80-gundam.1724807/</link>
+      <guid isPermaLink="false">1724807</guid>
+      <author>invalid@example.com (Strikerrr)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Strikerrr</dc:creator>
+      <content:encoded><![CDATA[Notice Regarding End of Service We would like to inform you that the online service features for MOBILE SUIT GUNDAM BATTLE OPERATION 2, such as Clan functions and sorties across various matches, are scheduled to conclude in Spring 2027. The exact End of Service date and further details will be announced at a later date. Please note that we plan to adjust the upcoming operational schedule for the Steam version to ensure parity in the Mobile Suits... Click to expand... Click to shrink... Read more]]></content:encoded>
+      <slash:comments>12</slash:comments>
+    </item>
+    <item>
+      <title>Fellow ADHD sufferers and low attention span gamers, how do you manage to game more often if time isn't an issue?</title>
+      <pubDate>Wed, 30 Dec 2026 04:19:37 +0000</pubDate>
+      <link>https://www.resetera.com/threads/fellow-adhd-sufferers-and-low-attention-span-gamers-how-do-you-manage-to-game-more-often-if-time-isnt-an-issue.1725029/</link>
+      <guid isPermaLink="false">1725029</guid>
+      <author>invalid@example.com (Kopite)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Kopite</dc:creator>
+      <content:encoded><![CDATA[As a child all the way up to early college long gaming sessions were a breeze. Now the thought of starting a game is almost a turn off due to how much time it'll take. I mostly game on PC so it's even worse, it's almost muscle memory for me now to open up a couple of extra tabs to Reddit and ERA, maybe a little Youtube. When the game gets going I can usually stick with it for at least an hour (easy alt+tab access is still a problem), but the biggest hurdle is just starting it. I've thought... Read more]]></content:encoded>
+      <slash:comments>31</slash:comments>
     </item>
     <item>
       <title>SpringTale is a roguelike platformer MMO with permadeath; inspired by MapleStory &amp; Realm of Mad God; coming to Steam on January 28, 2027</title>
-      <pubDate>Wed, 30 Dec 2026 01:41:11 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 03:54:03 +0000</pubDate>
       <link>https://www.resetera.com/threads/springtale-is-a-roguelike-platformer-mmo-with-permadeath-inspired-by-maplestory-realm-of-mad-god-coming-to-steam-on-january-28-2027.1725011/</link>
       <guid isPermaLink="false">1725011</guid>
       <author>invalid@example.com (crimsonheadGCN)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
       <dc:creator>crimsonheadGCN</dc:creator>
       <content:encoded><![CDATA[I found this while searching the personal calendar on Steam and thought it looked interesting: View: https://store.steampowered.com/app/4645020/SpringTale/ SpringTale Discover the world of SpringTale and wishlist on Steam. www.springtale.online This is an extended look of the game that the game's website is showcasing: View: https://youtu.be/mDbaDRYej0E I wonder how logging out will work?]]></content:encoded>
-      <slash:comments>8</slash:comments>
+      <slash:comments>10</slash:comments>
+    </item>
+    <item>
+      <title>[4Gamer] Final Fantasy Tactics - Ivalice Chronicles content coming in 2027 (?)</title>
+      <pubDate>Wed, 30 Dec 2026 02:45:40 +0000</pubDate>
+      <link>https://www.resetera.com/threads/4gamer-final-fantasy-tactics-ivalice-chronicles-content-coming-in-2027.1724489/</link>
+      <guid isPermaLink="false">1724489</guid>
+      <author>invalid@example.com (Chaserjoey)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Chaserjoey</dc:creator>
+      <content:encoded><![CDATA[<Question 4> Please tell us your aspirations for 2027 and a message for 4Gamer readers. With "Final Fantasy Tactics - Ivalice Chronicles," which was released in 2025, we received a lot of warm support from so many people. Thank you very much to everyone who has played and supported us so far. 2027 will be the year to unveil the content we have been preparing. We've put our all into making this enjoyable for everyone, so please look forward to it! Click to expand... Click to shrink... ... Read more]]></content:encoded>
+      <slash:comments>90</slash:comments>
+    </item>
+    <item>
+      <title>Good ClassicVania-style game recommendations</title>
+      <pubDate>Wed, 30 Dec 2026 02:41:03 +0000</pubDate>
+      <link>https://www.resetera.com/threads/good-classicvania-style-game-recommendations.1724477/</link>
+      <guid isPermaLink="false">1724477</guid>
+      <author>invalid@example.com (Zor)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Zor</dc:creator>
+      <content:encoded><![CDATA[I'm replaying the Castlevania series after watching Burst Error's wonderful recent full franchise playthrough and it's given me a taste for the classic pre-Symphony/Igavania games. I own all the released Castlevania collections, so I'm good for the franchise at large. It's other games I'm more interested in checking out too. Outside of Bloodstsined: Curse of the Moon 1 & 2, Bloodstained Classic Mode, Wallachia: Reign of Darkness, and Carpathian Night (starring Bela Lugosi!), what else fits... Read more]]></content:encoded>
+      <slash:comments>33</slash:comments>
+    </item>
+    <item>
+      <title>Does anyone else find it way too difficult to keep up with what indie devs they liked are doing after a few years?</title>
+      <pubDate>Wed, 30 Dec 2026 02:37:34 +0000</pubDate>
+      <link>https://www.resetera.com/threads/does-anyone-else-find-it-way-too-difficult-to-keep-up-with-what-indie-devs-they-liked-are-doing-after-a-few-years.1724816/</link>
+      <guid isPermaLink="false">1724816</guid>
+      <author>invalid@example.com (LinguisticGoblin)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>LinguisticGoblin</dc:creator>
+      <content:encoded><![CDATA[So it's nearing the end of the year and I'm doing my annual Steam cleanup where I go through my wishlist, backlog, and any recent steam page listings from developers I follow to try keep abreast of what I've any interest in playing - and I got to thinking about how insufficient it all feels, for maybe the fourth or fifth year in a row. There's been countless indie games I've played the last twenty years since they first started to be a thing during the seventh console generation, and I've... Read more]]></content:encoded>
+      <slash:comments>34</slash:comments>
     </item>
     <item>
       <title>The Afterlife expansion for Guild Wars Reforged was delayed for a week, now coming out on January 20, 2027</title>
@@ -141,28 +284,6 @@
       <slash:comments>63</slash:comments>
     </item>
     <item>
-      <title>What poorly received games do you think will undergo a positive retrospective reappraisal?</title>
-      <pubDate>Wed, 30 Dec 2026 01:10:52 +0000</pubDate>
-      <link>https://www.resetera.com/threads/what-poorly-received-games-do-you-think-will-undergo-a-positive-retrospective-reappraisal.1724561/</link>
-      <guid isPermaLink="false">1724561</guid>
-      <author>invalid@example.com (ClemenGOAT)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>ClemenGOAT</dc:creator>
-      <content:encoded><![CDATA[I've been thinking about this in relation to Insomniac's Wolverine and whether it'll be viewed more favourably in five or ten years. Games like The Order: 1886 and Ryse: Son of Rome seem to have developed a more appreciative audience over time. Interestingly, some of the things they were criticised for at launch, such as their short length and linear structure, are now qualities people actively seek out in an industry increasingly dominated by bloated open worlds and live-service games. I... Read more]]></content:encoded>
-      <slash:comments>144</slash:comments>
-    </item>
-    <item>
-      <title>What are some games that went from being well received to most thinking it was poor later on.</title>
-      <pubDate>Wed, 30 Dec 2026 01:06:42 +0000</pubDate>
-      <link>https://www.resetera.com/threads/what-are-some-games-that-went-from-being-well-received-to-most-thinking-it-was-poor-later-on.1724543/</link>
-      <guid isPermaLink="false">1724543</guid>
-      <author>invalid@example.com (nsilvias)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>nsilvias</dc:creator>
-      <content:encoded><![CDATA[Don't turn this into a FF16 thread The Outer Worlds always comes to mind. Ppl were like lol Bethesda sucks Obsidian rules when this came out and now most seem to not like it now. The Sequel doesnt seem to have generated much discussion.]]></content:encoded>
-      <slash:comments>154</slash:comments>
-    </item>
-    <item>
       <title>Stranger than Heaven already spotted at retail store Müller in Germany (beware of spoilers)</title>
       <pubDate>Wed, 30 Dec 2026 00:59:46 +0000</pubDate>
       <link>https://www.resetera.com/threads/stranger-than-heaven-already-spotted-at-retail-store-m%C3%BCller-in-germany-beware-of-spoilers.1724837/</link>
@@ -172,28 +293,6 @@
       <dc:creator>MauroNL</dc:creator>
       <content:encoded><![CDATA[https://x.com/ruoraen/status/2137937227040587858?s=19 Official release date is January 15th]]></content:encoded>
       <slash:comments>25</slash:comments>
-    </item>
-    <item>
-      <title>Does anyone else find it way too difficult to keep up with what indie devs they liked are doing after a few years?</title>
-      <pubDate>Wed, 30 Dec 2026 00:41:25 +0000</pubDate>
-      <link>https://www.resetera.com/threads/does-anyone-else-find-it-way-too-difficult-to-keep-up-with-what-indie-devs-they-liked-are-doing-after-a-few-years.1724816/</link>
-      <guid isPermaLink="false">1724816</guid>
-      <author>invalid@example.com (LinguisticGoblin)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>LinguisticGoblin</dc:creator>
-      <content:encoded><![CDATA[So it's nearing the end of the year and I'm doing my annual Steam cleanup where I go through my wishlist, backlog, and any recent steam page listings from developers I follow to try keep abreast of what I've any interest in playing - and I got to thinking about how insufficient it all feels, for maybe the fourth or fifth year in a row. There's been countless indie games I've played the last twenty years since they first started to be a thing during the seventh console generation, and I've... Read more]]></content:encoded>
-      <slash:comments>30</slash:comments>
-    </item>
-    <item>
-      <title>Anyone else feel like GTA 6 is a comfy game for them?</title>
-      <pubDate>Wed, 30 Dec 2026 00:00:52 +0000</pubDate>
-      <link>https://www.resetera.com/threads/anyone-else-feel-like-gta-6-is-a-comfy-game-for-them.1724690/</link>
-      <guid isPermaLink="false">1724690</guid>
-      <author>invalid@example.com (TheAbsolution)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>TheAbsolution</dc:creator>
-      <content:encoded><![CDATA[Is it just me that finds this game like, comfortable to live in and play around in? It's just nice to hop on and play it for a few hours, just hitting up spots to rob with Lucia or get a gym workout in for the day? like...it's just a complete world and I love it. Anyone else feel the same way? I never thought GTA would be like a comfort game for me like American Truck Sim or The Sims would be like for me but...yeah, it's great <3 Thoughts?]]></content:encoded>
-      <slash:comments>90</slash:comments>
     </item>
     <item>
       <title>Do You Have Any Retroactive or LTTP GotYs (Didn't Get to Something Until After Awards Season)?</title>
@@ -207,50 +306,6 @@
       <slash:comments>5</slash:comments>
     </item>
     <item>
-      <title>Favorite Spinoff in the last years?</title>
-      <pubDate>Tue, 29 Dec 2026 23:38:41 +0000</pubDate>
-      <link>https://www.resetera.com/threads/favorite-spinoff-in-the-last-years.1724984/</link>
-      <guid isPermaLink="false">1724984</guid>
-      <author>invalid@example.com (Platy)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Platy</dc:creator>
-      <content:encoded><![CDATA[Sometimes it feels like a good spinoff is a lost Art. The opinion that Shaolin Monks is actually the best Mortal Kombat game is a pretty common one So I ask you, ERA, what is your favorite spinoff released recently? Like lets try "since 2020" as our cutoff list And for reference of this thread, lets not consider Mario a spinoff of Donkey Kong for the sake of thread diversity =P]]></content:encoded>
-      <slash:comments>16</slash:comments>
-    </item>
-    <item>
-      <title>I have replayed almost all of Classic Mega Man</title>
-      <pubDate>Tue, 29 Dec 2026 23:26:58 +0000</pubDate>
-      <link>https://www.resetera.com/threads/i-have-replayed-almost-all-of-classic-mega-man.1724876/</link>
-      <guid isPermaLink="false">1724876</guid>
-      <author>invalid@example.com (Uzumaki Goku)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Uzumaki Goku</dc:creator>
-      <content:encoded><![CDATA[Just finished Bass play through of Mega Man 10. Will be starting Mega Man 11 tomorrow and I'll be done. I admit I didn't do the GB games or Mega Man & Bass (why that wasn't on Legacy Collection 2 I will never know) Overall, while mechanically I prefer the X series to the Classic series, I will admit there's no game in the mainline numbered classic series that I dislike which is more than I can say for X6 and X7 which are just terrible games. So I'd say the X series has higher highs than... Read more]]></content:encoded>
-      <slash:comments>31</slash:comments>
-    </item>
-    <item>
-      <title>What should Capcom learn from modern RE games? (Feedback for upcoming RE:Veronica)</title>
-      <pubDate>Tue, 29 Dec 2026 22:50:14 +0000</pubDate>
-      <link>https://www.resetera.com/threads/what-should-capcom-learn-from-modern-re-games-feedback-for-upcoming-re-veronica.1724753/</link>
-      <guid isPermaLink="false">1724753</guid>
-      <author>invalid@example.com (tasosbsbv)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>tasosbsbv</dc:creator>
-      <content:encoded><![CDATA[With Requiem almost being released for 1 year, there's been much conversation about it's shortcomings. Veronica is rumoured to be internally delayed because of RE9's feedback with more effort, supposedly, to be given to the semi open world structure and narrative of Veronica. What feedback would you personally give in order for Veronica to be a 10/10 Resident Evil game? Personal wishes: 1) Hard difficulty should be chosen from the start (An insanity type of difficulty for those who want to... Read more]]></content:encoded>
-      <slash:comments>90</slash:comments>
-    </item>
-    <item>
-      <title>[4Gamer] Final Fantasy Tactics - Ivalice Chronicles content coming in 2027 (?)</title>
-      <pubDate>Tue, 29 Dec 2026 22:43:34 +0000</pubDate>
-      <link>https://www.resetera.com/threads/4gamer-final-fantasy-tactics-ivalice-chronicles-content-coming-in-2027.1724489/</link>
-      <guid isPermaLink="false">1724489</guid>
-      <author>invalid@example.com (Chaserjoey)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Chaserjoey</dc:creator>
-      <content:encoded><![CDATA[<Question 4> Please tell us your aspirations for 2027 and a message for 4Gamer readers. With "Final Fantasy Tactics - Ivalice Chronicles," which was released in 2025, we received a lot of warm support from so many people. Thank you very much to everyone who has played and supported us so far. 2027 will be the year to unveil the content we have been preparing. We've put our all into making this enjoyable for everyone, so please look forward to it! Click to expand... Click to shrink... ... Read more]]></content:encoded>
-      <slash:comments>87</slash:comments>
-    </item>
-    <item>
       <title>Modders unlock disabled cores on 40 Series GPU(s)</title>
       <pubDate>Tue, 29 Dec 2026 22:26:10 +0000</pubDate>
       <link>https://www.resetera.com/threads/modders-unlock-disabled-cores-on-40-series-gpu-s.1724558/</link>
@@ -260,17 +315,6 @@
       <dc:creator>GeoNeo</dc:creator>
       <content:encoded><![CDATA[https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus Modders enable 256 extra CUDA cores on GeForce RTX 4080, RTX 4090 could gain 512 Click to expand... Click to shrink... I did a test setup on my ASUS Strix OC 4090. BEFORE AFTER At the moment it's still early days so process is a bit annoying since you need to make a boot USB and disable secure boot for the... Read more]]></content:encoded>
       <slash:comments>16</slash:comments>
-    </item>
-    <item>
-      <title>Good ClassicVania-style game recommendations</title>
-      <pubDate>Tue, 29 Dec 2026 21:47:57 +0000</pubDate>
-      <link>https://www.resetera.com/threads/good-classicvania-style-game-recommendations.1724477/</link>
-      <guid isPermaLink="false">1724477</guid>
-      <author>invalid@example.com (Zor)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Zor</dc:creator>
-      <content:encoded><![CDATA[I'm replaying the Castlevania series after watching Burst Error's wonderful recent full franchise playthrough and it's given me a taste for the classic pre-Symphony/Igavania games. I own all the released Castlevania collections, so I'm good for the franchise at large. It's other games I'm more interested in checking out too. Outside of Bloodstsined: Curse of the Moon 1 & 2, Bloodstained Classic Mode, Wallachia: Reign of Darkness, and Carpathian Night (starring Bela Lugosi!), what else fits... Read more]]></content:encoded>
-      <slash:comments>30</slash:comments>
     </item>
     <item>
       <title>"Toymaker: Threads of Joy" is a toy-crafting game similar in style to Dressmaker; coming to Steam on January 18, 2027; demo currently available</title>
@@ -293,28 +337,6 @@
       <dc:creator>crimsonheadGCN</dc:creator>
       <content:encoded><![CDATA[View: https://store.steampowered.com/app/2239670/Glory_To_The_Heroes/ A patch from earlier in the month said that the game is now running on Unreal Engine 6: Glory To The Heroes™ - Update - Patch 0.2.7 - Steam News The game now runs on UE6. Update adds a new night mode, new weapons, thermal and night optics, a new progression and meta layer, a reworked movement store.steampowered.com I thought UE6 won't be available till next year, but according to the developers it's available from the open source repo: It's publicly available for around a year from Epic Games UE open source repo, for…]]></content:encoded>
       <slash:comments>6</slash:comments>
-    </item>
-    <item>
-      <title>GTA 6 Seems to Have Caught the Attention of Non Gaming Channels ( Engineers,Coffee channel,book channel and others)</title>
-      <pubDate>Tue, 29 Dec 2026 19:58:01 +0000</pubDate>
-      <link>https://www.resetera.com/threads/gta-6-seems-to-have-caught-the-attention-of-non-gaming-channels-engineers-coffee-channel-book-channel-and-others.1724447/</link>
-      <guid isPermaLink="false">1724447</guid>
-      <author>invalid@example.com (NotDaRealSlimShady)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>NotDaRealSlimShady</dc:creator>
-      <content:encoded><![CDATA[The youtube algorithm aimed its gta 6 cannon at me recently so i'm getting some unexpected reccomendations, all focusing on the worldbuilding most of these are non gaming channels. Tour of all the Coffee joints from a coffee channel View: https://youtu.be/t_g4ng27dyU All the books and magazines View: https://youtu.be/Fn5WQvJapAM Civil engineer reviewing the road layouts and signage View: https://youtu.be/iXYrCf6Rqa0 Nuclear Engineer talking about the nuclear plant in game... Read more]]></content:encoded>
-      <slash:comments>43</slash:comments>
-    </item>
-    <item>
-      <title>Gundam Battle Operation 2 announces end of service and deploys ∀ Gundam</title>
-      <pubDate>Tue, 29 Dec 2026 19:32:47 +0000</pubDate>
-      <link>https://www.resetera.com/threads/gundam-battle-operation-2-announces-end-of-service-and-deploys-%E2%88%80-gundam.1724807/</link>
-      <guid isPermaLink="false">1724807</guid>
-      <author>invalid@example.com (Strikerrr)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Strikerrr</dc:creator>
-      <content:encoded><![CDATA[Notice Regarding End of Service We would like to inform you that the online service features for MOBILE SUIT GUNDAM BATTLE OPERATION 2, such as Clan functions and sorties across various matches, are scheduled to conclude in Spring 2027. The exact End of Service date and further details will be announced at a later date. Please note that we plan to adjust the upcoming operational schedule for the Steam version to ensure parity in the Mobile Suits... Click to expand... Click to shrink... Read more]]></content:encoded>
-      <slash:comments>11</slash:comments>
     </item>
     <item>
       <title>Folks with cartridge game collections: how do you organize 'em?</title>
@@ -359,17 +381,6 @@
       <dc:creator>Truno</dc:creator>
       <content:encoded><![CDATA[UK software sales chart for the week ending December 26, 2026 - Nintendo Switch Sports Resort takes the lead from Zelda The latest UK software sales chart for the week ending December 26, 2026 is now available. The Legend of Zelda: Ocarina of Time has been Nintendo’s top seller as of late. However, it’s actually a different title that’s now in front: Nintendo Switch Sports Resort. The two games swap positions, so... nintendoeverything.com The latest UK software sales chart for the week ending December 26, 2026 is now available. Click to expand... Click to shrink... # Title Publisher Last week…]]></content:encoded>
       <slash:comments>3</slash:comments>
-    </item>
-    <item>
-      <title>Do you think that the social links in Persona 6 will be fully voice acted?</title>
-      <pubDate>Tue, 29 Dec 2026 15:16:50 +0000</pubDate>
-      <link>https://www.resetera.com/threads/do-you-think-that-the-social-links-in-persona-6-will-be-fully-voice-acted.1724432/</link>
-      <guid isPermaLink="false">1724432</guid>
-      <author>invalid@example.com (TheChungusAmongUs)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>TheChungusAmongUs</dc:creator>
-      <content:encoded><![CDATA[So I started a third playthrough of Persona 5/Royal since I haven't played it since it originally came out almost 7 years ago and wanted to do so before Revival came out, and I was surprised to see that the social links were not fully voiced in Royal despite for some reason thinking they were. And I am starting to wonder if P6 will have fully voiced social links. Usually in the Persona games only the first part and the last part of the S-Link are fully voiced. If I'm not wrong I think... Read more]]></content:encoded>
-      <slash:comments>41</slash:comments>
     </item>
     <item>
       <title>ps5 pro + external ssd - always get errors when waking up</title>
@@ -436,17 +447,6 @@
       <dc:creator>Bishop89</dc:creator>
       <content:encoded><![CDATA[View: https://m.youtube.com/watch?v=IjZvK67YKCA&pp=0gcJCWcCo7VqN5tD Don't grow. In the world of Ever Fables, growing up is a crime. Guide a girl who carries the light and free animals chained in the dark. Ever Fables (Vietnamese title: Hằng Tích) is a dark fairy-tale adventure with a horror tone. NorthStar Games, an independent studio in Ho Chi Minh City, Vietnam, revealed the game at the Indie Games Vietnam Awards on 27 December 2026. The studio is building it in Godot. Ever Fables... Click to expand... Click to shrink... Read more]]></content:encoded>
       <slash:comments>0</slash:comments>
-    </item>
-    <item>
-      <title>Anime News Network's Top 10 Games of 2026</title>
-      <pubDate>Tue, 29 Dec 2026 03:18:01 +0000</pubDate>
-      <link>https://www.resetera.com/threads/anime-news-networks-top-10-games-of-2026.1724414/</link>
-      <guid isPermaLink="false">1724414</guid>
-      <author>invalid@example.com (werezompire)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>werezompire</dc:creator>
-      <content:encoded><![CDATA[https://www.animenewsnetwork.com/feature/2026-12-28/the-best-video-games-of-2026/.244134 In no particular order: Ace Combat 8: Wings of Theve Pokémon Pokopia Steins;Gate Re:Boot Legend of Heroes: Trails beyond the Horizon Rhythm Heaven Groove Romeo is a Dead Man Code Vein II Onimusha: Way of the Sword Pragmata Legend of Zelda: Ocarina of Time]]></content:encoded>
-      <slash:comments>15</slash:comments>
     </item>
   </channel>
 </rss>
