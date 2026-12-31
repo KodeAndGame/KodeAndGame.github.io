@@ -3,175 +3,285 @@
   <channel>
     <title>Gaming Forum</title>
     <description>The latest video game news, discussions, announcements, industry gossip, sales figures, bargains and reviews. The pulse of the gaming industry.</description>
-    <pubDate>Wed, 30 Dec 2026 23:58:18 +0000</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 23:58:18 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 07:13:33 +0000</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:13:33 +0000</lastBuildDate>
     <generator>ResetEra</generator>
     <link>https://www.resetera.com/</link>
     <atom:link rel="self" type="application/rss+xml" href="https://www.resetera.com/forums/gaming-forum.7/index.rss"/>
     <item>
-      <title>Has a series revival/reboot upset you to the point you'd rather it not exist? That's Belmont's Curse for me</title>
-      <pubDate>Wed, 30 Dec 2026 23:57:51 +0000</pubDate>
-      <link>https://www.resetera.com/threads/has-a-series-revival-reboot-upset-you-to-the-point-youd-rather-it-not-exist-thats-belmonts-curse-for-me.1725233/</link>
-      <guid isPermaLink="false">1725233</guid>
-      <author>invalid@example.com (DominicanGlory)</author>
+      <title>No One Lives Forever 1, 2, and Contract J.A.C.K. ... now all playable in your PC/Mac web browser</title>
+      <pubDate>Thu, 31 Dec 2026 07:13:08 +0000</pubDate>
+      <link>https://www.resetera.com/threads/no-one-lives-forever-1-2-and-contract-j-a-c-k-now-all-playable-in-your-pc-mac-web-browser.1725647/</link>
+      <guid isPermaLink="false">1725647</guid>
+      <author>invalid@example.com (Dan-o)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>DominicanGlory</dc:creator>
-      <content:encoded><![CDATA[The game is absolutely everything I would not want in a new Castlevania game. The art style is distracting and not very clear, camera is pulled too far back, the enemies are not deliberate rather they seem to be aggro all the time and don't have any interesting quirks/special animations. The weapons don't feel unique and the music might as well not exist. Characters were wooden cardboards and the level design was also not intrinsically Castlevania. I want Gothic Beauty, music I will listen... Read more]]></content:encoded>
-      <slash:comments>144</slash:comments>
+      <dc:creator>Dan-o</dc:creator>
+      <content:encoded><![CDATA[Edit: Sorry, forgot about the AI rule. Reported this post. Mods can delete/lock this.]]></content:encoded>
+      <slash:comments>8</slash:comments>
     </item>
     <item>
-      <title>Russia bans developer of Metro video game series as 'undesirable' weeks before new release</title>
-      <pubDate>Wed, 30 Dec 2026 23:57:50 +0000</pubDate>
-      <link>https://www.resetera.com/threads/russia-bans-developer-of-metro-video-game-series-as-undesirable-weeks-before-new-release.1725497/</link>
-      <guid isPermaLink="false">1725497</guid>
-      <author>invalid@example.com (Bishop89)</author>
+      <title>Gacha Players! What where your favorite songs that released this year?</title>
+      <pubDate>Thu, 31 Dec 2026 07:12:37 +0000</pubDate>
+      <link>https://www.resetera.com/threads/gacha-players-what-where-your-favorite-songs-that-released-this-year.1725542/</link>
+      <guid isPermaLink="false">1725542</guid>
+      <author>invalid@example.com (Kalentan)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Bishop89</dc:creator>
-      <content:encoded><![CDATA[https://www.reddit.com/r/Games/comments/1ywqr9z/russia_bans_developer_of_metro_video_game_series/ Russia has declared 4A Games, the developer of the Metro video game series, an "undesirable" organisation, exposing anyone who takes part in or funds its work to possible prosecution. The Prosecutor General's Office made the designation on 17 December, and the Justice Ministry has since added 4A Games Limited to its register of "undesirable" groups, independent news outlet Mediazona... Click to expand... Click to shrink... Read more]]></content:encoded>
-      <slash:comments>11</slash:comments>
+      <dc:creator>Kalentan</dc:creator>
+      <content:encoded><![CDATA[It's often the case that a lot of Gacha games have some quality music- so I am curious to hear people's favorites from the ones they play! For me, I think these are my Top 6: I do think this is my absolute Top #1, but the rest below it aren't ordered lol View: https://www.youtube.com/watch?v=DNGFZ7xgJTk View: https://www.youtube.com/watch?v=TwOp4z9U0ug Though you also should listen to the 2nd part as well: View: https://www.youtube.com/watch?v=25PFCruZ83M ... Read more]]></content:encoded>
+      <slash:comments>17</slash:comments>
     </item>
     <item>
-      <title>Potential PS6 chips spotted at B0 revision in AMD drivers.</title>
-      <pubDate>Wed, 30 Dec 2026 23:57:18 +0000</pubDate>
-      <link>https://www.resetera.com/threads/potential-ps6-chips-spotted-at-b0-revision-in-amd-drivers.1725176/</link>
-      <guid isPermaLink="false">1725176</guid>
-      <author>invalid@example.com (Marano)</author>
+      <title>How Many New Games Do You Plan To Get In January? (January 2027 Releases, Image Heavy)</title>
+      <pubDate>Thu, 31 Dec 2026 07:11:51 +0000</pubDate>
+      <link>https://www.resetera.com/threads/how-many-new-games-do-you-plan-to-get-in-january-january-2027-releases-image-heavy.1725644/</link>
+      <guid isPermaLink="false">1725644</guid>
+      <author>invalid@example.com (Angie)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Marano</dc:creator>
-      <content:encoded><![CDATA[Over on the AnandTech forums, a user made an interesting discovery in AMD's upcoming Alpha Trion (RDNA 5) Windows drivers. They found two interesting GPU codenames: ATLite1 B0 ATLite3 Three things are interesting about this: The "Lite" designation. AMD has previously used this naming convention for console GPUs. The codename of the PS5's GPU was "Navi10Lite". The existence of two variants. These could potentially correspond to the PS6 home console (Orion) and the... Read more]]></content:encoded>
-      <slash:comments>264</slash:comments>
+      <dc:creator>Angie</dc:creator>
+      <content:encoded><![CDATA[Citrus Summer (PC) – January 5 ​ Citrus Summer is a yuri visual novel set in the urban workplace. Play as Rachel, a single corporate worker stuck in overtime, and navigate unexpected romance with three women—a sharp boutique owner, a talented new colleague, or your childhood best friend. Your choices decide whose heart you capture. Click to expand... Click to shrink... ... Read more]]></content:encoded>
+      <slash:comments>16</slash:comments>
     </item>
     <item>
-      <title>It's kinda nuts how crazy CRTs have gotten in the used market.</title>
-      <pubDate>Wed, 30 Dec 2026 23:57:03 +0000</pubDate>
-      <link>https://www.resetera.com/threads/its-kinda-nuts-how-crazy-crts-have-gotten-in-the-used-market.1725209/</link>
-      <guid isPermaLink="false">1725209</guid>
-      <author>invalid@example.com (entremet)</author>
+      <title>Do You Like Your Favorite Movie/TV Show/Album/Book More Than Your Favorite Game?</title>
+      <pubDate>Thu, 31 Dec 2026 07:10:19 +0000</pubDate>
+      <link>https://www.resetera.com/threads/do-you-like-your-favorite-movie-tv-show-album-book-more-than-your-favorite-game.1725614/</link>
+      <guid isPermaLink="false">1725614</guid>
+      <author>invalid@example.com (TradedHats)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>entremet</dc:creator>
-      <content:encoded><![CDATA[I'm fond of these things. I have two. A consumer Wega set and Sony BVM I got on Facebook Marketplace around a decade ago for 250. I've been using mine more with the recent Analogue Pocket update. Pretty fun playing a lot of arcade cores on it with a CRT. Gives arcade vibes. I check Marketplace today and even tiny PVMs are close to 800. Consumer sets, especially Sony ones, are pretty pricey. I found my Wega on the street! You can still find stuff on the street but it's a crapshoot. They... Read more]]></content:encoded>
-      <slash:comments>112</slash:comments>
+      <dc:creator>TradedHats</dc:creator>
+      <content:encoded><![CDATA[Just curious, as I know some of you might like music, TV, movies or books as much or even more than games. But how does your favorite from that medium, even though they could be completely different, stack up against your favorite game?]]></content:encoded>
+      <slash:comments>13</slash:comments>
     </item>
     <item>
-      <title>PlayStation Plus Monthly Games for January 2027: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter</title>
-      <pubDate>Wed, 30 Dec 2026 23:56:54 +0000</pubDate>
-      <link>https://www.resetera.com/threads/playstation-plus-monthly-games-for-january-2027-ghost-of-y%C5%8Dtei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter.1725494/</link>
-      <guid isPermaLink="false">1725494</guid>
-      <author>invalid@example.com (Bishop89)</author>
+      <title>Antopolis: The Ant Colony Simulator is an ant simulator that turns into a horror game if pirated</title>
+      <pubDate>Thu, 31 Dec 2026 06:58:35 +0000</pubDate>
+      <link>https://www.resetera.com/threads/antopolis-the-ant-colony-simulator-is-an-ant-simulator-that-turns-into-a-horror-game-if-pirated.1725524/</link>
+      <guid isPermaLink="false">1725524</guid>
+      <author>invalid@example.com (crimsonheadGCN)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Bishop89</dc:creator>
-      <content:encoded><![CDATA[psblog The PlayStation Plus version of Ghost of Yōtei Legends is a standalone experience that does not include the base Ghost of Yōtei game. Click to expand... Click to shrink...]]></content:encoded>
-      <slash:comments>10</slash:comments>
-    </item>
-    <item>
-      <title>Eurogamer - The 50 best games of 2026</title>
-      <pubDate>Wed, 30 Dec 2026 23:56:06 +0000</pubDate>
-      <link>https://www.resetera.com/threads/eurogamer-the-50-best-games-of-2026.1725158/</link>
-      <guid isPermaLink="false">1725158</guid>
-      <author>invalid@example.com (Truno)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Truno</dc:creator>
-      <content:encoded><![CDATA[https://www.eurogamer.net/the-50-best-games-of-2026-ranked Full top 50: Spoiler 50 - Romeo is a Deadman 49 - Fields of Mistria 48 - Star Fox 47 - Esoteric Ebb 46 - Nivalis Nights 45 - Valor Mortis 44 - Tomodachi Life: Living the Dream 43 - Silver Pines 42 - Lego Batman: Legacy of the Dark Knight 41 - Yoshi and the Mysterious Book 40 - Reanimal 39 - Path of Exile 2 38 - Saros 37 - Vholume 36 - Star Wars Zero Company 35 - Warhammer 40,000: Dawn of War 4 34 - Nioh 3 33 - Mixtape 32 -... Read more]]></content:encoded>
-      <slash:comments>119</slash:comments>
-    </item>
-    <item>
-      <title>Anyone else feel like GTA 6 is a comfy game for them?</title>
-      <pubDate>Wed, 30 Dec 2026 23:55:36 +0000</pubDate>
-      <link>https://www.resetera.com/threads/anyone-else-feel-like-gta-6-is-a-comfy-game-for-them.1724690/</link>
-      <guid isPermaLink="false">1724690</guid>
-      <author>invalid@example.com (TheAbsolution)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>TheAbsolution</dc:creator>
-      <content:encoded><![CDATA[Is it just me that finds this game like, comfortable to live in and play around in? It's just nice to hop on and play it for a few hours, just hitting up spots to rob with Lucia or get a gym workout in for the day? like...it's just a complete world and I love it. Anyone else feel the same way? I never thought GTA would be like a comfort game for me like American Truck Sim or The Sims would be like for me but...yeah, it's great <3 Thoughts?]]></content:encoded>
-      <slash:comments>144</slash:comments>
+      <dc:creator>crimsonheadGCN</dc:creator>
+      <content:encoded><![CDATA[It was released on December 16, 2026 View: https://store.steampowered.com/app/4910350/Antopolis_The_Ant_Colony_Simulator/ https://www.reddit.com/r/PiratedGames/s/fNAPkW3QxJ From a post on the Reddit thread: actually more info this time i decompiled both dlls and the game literally has a class called SteamDllInspection that checks for goldberg and wus1. if it detects either it launches Antopolis.Unlocked.dll which is an entirely different version of the game both dlls have the... Click to expand... Click to shrink... Read more]]></content:encoded>
+      <slash:comments>38</slash:comments>
     </item>
     <item>
       <title>Playing FF13 and wondering why it was so hated…</title>
-      <pubDate>Wed, 30 Dec 2026 23:55:09 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 06:44:28 +0000</pubDate>
       <link>https://www.resetera.com/threads/playing-ff13-and-wondering-why-it-was-so-hated%E2%80%A6.1725338/</link>
       <guid isPermaLink="false">1725338</guid>
       <author>invalid@example.com (Salikawood)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
       <dc:creator>Salikawood</dc:creator>
       <content:encoded><![CDATA[Hi y'all I was a Kingdom Hearts child since 2002. My father tried to buy me Final Fantasy X one year because he put two and two together that they were from the same company But it was too complicated and I never even made it to Spira lol :( I never touched Final Fantasy again until 2022 with the OG FF7. Life changing….and it really made me question why I waited so... Read more]]></content:encoded>
-      <slash:comments>308</slash:comments>
+      <slash:comments>358</slash:comments>
     </item>
     <item>
-      <title>Racism in Path of Exile 2 [Light Spoilers]</title>
-      <pubDate>Wed, 30 Dec 2026 23:29:24 +0000</pubDate>
-      <link>https://www.resetera.com/threads/racism-in-path-of-exile-2-light-spoilers.1725386/</link>
-      <guid isPermaLink="false">1725386</guid>
-      <author>invalid@example.com (AtlanticDiva)</author>
+      <title>[Polygon] Queen’s Domain Creators Have a Bigger Plan Than Making a Sequel</title>
+      <pubDate>Thu, 31 Dec 2026 06:41:58 +0000</pubDate>
+      <link>https://www.resetera.com/threads/polygon-queen%E2%80%99s-domain-creators-have-a-bigger-plan-than-making-a-sequel.1725584/</link>
+      <guid isPermaLink="false">1725584</guid>
+      <author>invalid@example.com (Kalentan)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>AtlanticDiva</dc:creator>
-      <content:encoded><![CDATA[So I've been getting into PoE2 the last few days since it came out on PS5. Picked the Sorceress as my starting class, really enjoyed Act 1, then got to Act 2 and started to get a bit of a weird vibe about the Orientalist depiction of the Maraketh. It felt like the game was relying a bit on tired stereotypes about the Middle East, but I at least got the sense that the Maraketh were being fleshed out and explored with some depth. Based on this act alone, I would have been willing to give the... Read more]]></content:encoded>
-      <slash:comments>21</slash:comments>
+      <dc:creator>Kalentan</dc:creator>
+      <content:encoded><![CDATA[Queen’s Domain Creators Have a Bigger Plan Than Making a Sequel Resident Evil 5 is on their minds www.polygon.com The team behind Queen's Domain isn't necessarily interested in making a sequel to its breakout indie hit. But as Eric Berger, one half of developer Freshly Baked Games, told Polygon in November as part of our GOTY Talks series , they do have an idea of what they'd like to make next: a survival-action game inspired by less-revered Resident Evil games. Berge said the two-person studio has plenty of other genres... Click to expand... Click to shrink... Read more]]></content:encoded>
+      <slash:comments>36</slash:comments>
     </item>
     <item>
-      <title>Grand Theft Auto VI officially has the third most GOTY awards ever in a given year</title>
-      <pubDate>Wed, 30 Dec 2026 23:23:12 +0000</pubDate>
-      <link>https://www.resetera.com/threads/grand-theft-auto-vi-officially-has-the-third-most-goty-awards-ever-in-a-given-year.1724705/</link>
-      <guid isPermaLink="false">1724705</guid>
-      <author>invalid@example.com (Neat)</author>
+      <title>PSA Valor Mortis is more like Dishonored than Dark Souls</title>
+      <pubDate>Thu, 31 Dec 2026 06:35:50 +0000</pubDate>
+      <link>https://www.resetera.com/threads/psa-valor-mortis-is-more-like-dishonored-than-dark-souls.1725578/</link>
+      <guid isPermaLink="false">1725578</guid>
+      <author>invalid@example.com (Nida)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Neat</dc:creator>
-      <content:encoded><![CDATA[Thanks to Angie for compiling the data on this. GTA VI is currently (at the time of writing this thread) sitting at 352 GOTY awards out of a possible 436, which means 80.7% of all awards were given to this game. This means that not only does it have the 3rd highest overall in terms of award count, but it's also 2nd highest in terms of ratio of wins in a respective year. Really impressive stuff. Here are the numbers: Clair Obscur: Expedition 33 (Sandfall Interactive) - 517... Read more]]></content:encoded>
-      <slash:comments>303</slash:comments>
+      <dc:creator>Nida</dc:creator>
+      <content:encoded><![CDATA[I know there are people who don't like Soulslikes and may have dismissed Valor Mortis because of the label. Hell I was hesitant to start it because I just finished Dark Souls 2 and I was worried it would feel too similar but that's not the case at all. I may have missed it, in fact Eurogamer said it in a preview, but the game feels much more like Dishonored than Dark Souls or other Soulslikes. Yes you can lose all of your XP/currency if you die twice, but you invest into a perk tree. The... Read more]]></content:encoded>
+      <slash:comments>18</slash:comments>
     </item>
     <item>
-      <title>Which game(s) are you most excited about in Q1 2027?</title>
-      <pubDate>Wed, 30 Dec 2026 23:19:00 +0000</pubDate>
-      <link>https://www.resetera.com/threads/which-game-s-are-you-most-excited-about-in-q1-2027.1725191/</link>
-      <guid isPermaLink="false">1725191</guid>
-      <author>invalid@example.com (rama_)</author>
+      <title>What games are you looking forward to most, or expect to see, in 2027?</title>
+      <pubDate>Thu, 31 Dec 2026 06:29:40 +0000</pubDate>
+      <link>https://www.resetera.com/threads/what-games-are-you-looking-forward-to-most-or-expect-to-see-in-2027.1725587/</link>
+      <guid isPermaLink="false">1725587</guid>
+      <author>invalid@example.com (erinlime)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>rama_</dc:creator>
-      <content:encoded><![CDATA[A fantastic year in gaming is almost over. It's been pretty quiet since GTA VI released in November, but 2027 ushers forth a new wave of big game releases. I've been bouncing off of games like crazy over the past month or so; nothing has seemed to stick. So I'm looking forward to some new releases to hopefully catch my interest again. What are you most looking forward to in Q1? Q1 is January 1 to March 31, so please keep it to that for this thread. I'm personally most excited to... Read more]]></content:encoded>
-      <slash:comments>176</slash:comments>
+      <dc:creator>erinlime</dc:creator>
+      <content:encoded><![CDATA[It's the end of the year, everyone's doing their predictions, but I just want to see what people are excited for. Only rule is it has to be either announced or extremely likely for 2027. My personal list: Metroid Ravenous Until Dawn 2 Yu-Gi-Oh! Tag Force GX Persona 4 Revival Kirby and the World Beyond Final Fantasy VII Revelation Mega Man: Dual Override God of War Laufey Armored Core: Prisoner's Vigil Bloodstained: The Scarlet Engagement Kingdom Hearts... Read more]]></content:encoded>
+      <slash:comments>48</slash:comments>
     </item>
     <item>
-      <title>Stranger than Heaven already spotted at retail store Müller in Germany (beware of spoilers)</title>
-      <pubDate>Wed, 30 Dec 2026 22:55:36 +0000</pubDate>
-      <link>https://www.resetera.com/threads/stranger-than-heaven-already-spotted-at-retail-store-m%C3%BCller-in-germany-beware-of-spoilers.1724837/</link>
-      <guid isPermaLink="false">1724837</guid>
-      <author>invalid@example.com (MauroNL)</author>
+      <title>Olympic Soccer: Atlanta 1996 OST - Track 7</title>
+      <pubDate>Thu, 31 Dec 2026 05:28:40 +0000</pubDate>
+      <link>https://www.resetera.com/threads/olympic-soccer-atlanta-1996-ost-track-7.1725623/</link>
+      <guid isPermaLink="false">1725623</guid>
+      <author>invalid@example.com (Dest)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>MauroNL</dc:creator>
-      <content:encoded><![CDATA[https://x.com/ruoraen/status/2137937227040587858?s=19 Official release date is January 15th]]></content:encoded>
-      <slash:comments>29</slash:comments>
+      <dc:creator>Dest</dc:creator>
+      <content:encoded><![CDATA[View: https://www.youtube.com/watch?v=SOziNlTI9bs That's it honestly.]]></content:encoded>
+      <slash:comments>1</slash:comments>
+    </item>
+    <item>
+      <title>Postal 3 and other Akella Published Games delisted from Steam</title>
+      <pubDate>Thu, 31 Dec 2026 05:23:20 +0000</pubDate>
+      <link>https://www.resetera.com/threads/postal-3-and-other-akella-published-games-delisted-from-steam.1725599/</link>
+      <guid isPermaLink="false">1725599</guid>
+      <author>invalid@example.com (Platinum Raven)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Platinum Raven</dc:creator>
+      <content:encoded><![CDATA[Shout out to XoXoXenogears in the PC Gaming ERA Thread for noticing this. Akella was a video game publisher who went defunct back in 2012. They had the following games/DLC on Steam that have now been delisted: Name Link Postal III View: https://store.steampowered.com/app/10220/Postal_III/ Sea Dogs: City of Abandoned Ships View: https://store.steampowered.com/app/937940/Sea_Dogs_City_of_Abandoned_Ships/ ... Read more]]></content:encoded>
+      <slash:comments>12</slash:comments>
     </item>
     <item>
       <title>Best Gaming Moments of 2026 (Please Tag Spoilers)</title>
-      <pubDate>Wed, 30 Dec 2026 22:54:31 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 05:23:02 +0000</pubDate>
       <link>https://www.resetera.com/threads/best-gaming-moments-of-2026-please-tag-spoilers.1725371/</link>
       <guid isPermaLink="false">1725371</guid>
       <author>invalid@example.com (Plum)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
       <dc:creator>Plum</dc:creator>
       <content:encoded><![CDATA[Often I find that a singular moment within a game is enough to really 'make' it. Even if it's fleeting, and unrelated So this thread is all about those moments. I'm talking about small sequences, events, culminations, and so on. Maybe even a single button press. The game isn't built on them, they can be scripted or non-scripted, but what makes a 'moment' is how lasting of an impression it gives in comparison to how fleeting it may be. They're those parts of a game that truly stand out as a... Read more]]></content:encoded>
-      <slash:comments>46</slash:comments>
+      <slash:comments>63</slash:comments>
     </item>
     <item>
-      <title>Steam Best Sellers of 2026</title>
-      <pubDate>Wed, 30 Dec 2026 22:47:55 +0000</pubDate>
-      <link>https://www.resetera.com/threads/steam-best-sellers-of-2026.1724861/</link>
-      <guid isPermaLink="false">1724861</guid>
-      <author>invalid@example.com (-Tetsuo-)</author>
+      <title>Cailee Spaeny Calls Elden Ring Movie “Lynchian” &amp; Compares World To Hieronymus Bosch’s Hell Paintings</title>
+      <pubDate>Thu, 31 Dec 2026 05:15:51 +0000</pubDate>
+      <link>https://www.resetera.com/threads/cailee-spaeny-calls-elden-ring-movie-%E2%80%9Clynchian%E2%80%9D-compares-world-to-hieronymus-bosch%E2%80%99s-hell-paintings.1725536/</link>
+      <guid isPermaLink="false">1725536</guid>
+      <author>invalid@example.com (Zor)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>-Tetsuo-</dc:creator>
-      <content:encoded><![CDATA[https://store.steampowered.com/charts/bestofyear/2026 Here are the overall highest revenue of the year Marathon making it to Gold is legit shocking to me. New Releases only, but still.]]></content:encoded>
-      <slash:comments>132</slash:comments>
+      <dc:creator>Zor</dc:creator>
+      <content:encoded><![CDATA[Saw this doing the rounds and was surprised nobody had posted it yet. Cailee did an interview recently that briefly touched on A24's upcoming blockbuster written and directed by Alex Garland, and she had some very cool things to say about it: "It's a very big deal. If anyone is watching this and they're a gamer, they're gonna know what I'm talking about. In Alex's hands, I think it's going to be such a stunning film…It was actually good bonding for all of us," Spaeny said of the... Click to expand... Click to shrink... Read more]]></content:encoded>
+      <slash:comments>48</slash:comments>
     </item>
     <item>
-      <title>Triangle Strategy is so Underrated, and the best of the HD-2D games imo</title>
-      <pubDate>Wed, 30 Dec 2026 22:45:13 +0000</pubDate>
-      <link>https://www.resetera.com/threads/triangle-strategy-is-so-underrated-and-the-best-of-the-hd-2d-games-imo.1724840/</link>
-      <guid isPermaLink="false">1724840</guid>
-      <author>invalid@example.com (Chumtrios)</author>
+      <title>We've seen enough of DELTARUNE to not need THEORIES here... which secret boss has the best theme?</title>
+      <pubDate>Thu, 31 Dec 2026 05:06:23 +0000</pubDate>
+      <link>https://www.resetera.com/threads/weve-seen-enough-of-deltarune-to-not-need-theories-here-which-secret-boss-has-the-best-theme.1725596/</link>
+      <guid isPermaLink="false">1725596</guid>
+      <author>invalid@example.com (Teusery)</author>
       <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Chumtrios</dc:creator>
-      <content:encoded><![CDATA[So, after completing fortune's weave , I had an itch for strategy rpgs, looked everywhere for a game that could bring that feeling of a deep gameplay system and satisfactory team building. Lo and Behold, this game has me hooked like no other on the genre. First, the great political drama and characters compared to something like Fire emblem feels amazing, nothing against fire emblem but those characters felt human, the little events that play in between battles are amazing. Their deep... Read more]]></content:encoded>
-      <slash:comments>187</slash:comments>
+      <dc:creator>Teusery</dc:creator>
+      <content:encoded><![CDATA[Title. In order: View: https://www.youtube.com/watch?v=Z01Tsgwe2dQ View: https://www.youtube.com/watch?v=V31PVkwzpEY View: https://www.youtube.com/watch?v=B8Us0DZgexw View: https://www.youtube.com/watch?v=tBdLO8u-0L8 https://www.youtube.com/watch?v=tlFnfEWZCtQ]]></content:encoded>
+      <slash:comments>12</slash:comments>
+    </item>
+    <item>
+      <title>Potential PS6 chips spotted at B0 revision in AMD drivers.</title>
+      <pubDate>Thu, 31 Dec 2026 04:58:01 +0000</pubDate>
+      <link>https://www.resetera.com/threads/potential-ps6-chips-spotted-at-b0-revision-in-amd-drivers.1725176/</link>
+      <guid isPermaLink="false">1725176</guid>
+      <author>invalid@example.com (Marano)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Marano</dc:creator>
+      <content:encoded><![CDATA[Over on the AnandTech forums, a user made an interesting discovery in AMD's upcoming Alpha Trion (RDNA 5) Windows drivers. They found two interesting GPU codenames: ATLite1 B0 ATLite3 Three things are interesting about this: The "Lite" designation. AMD has previously used this naming convention for console GPUs. The codename of the PS5's GPU was "Navi10Lite". The existence of two variants. These could potentially correspond to the PS6 home console (Orion) and the... Read more]]></content:encoded>
+      <slash:comments>293</slash:comments>
+    </item>
+    <item>
+      <title>Celeste update 1.5 beta now available. New MacOS Apple Silicon version, Added Celeste Classic 2, &amp; more.</title>
+      <pubDate>Thu, 31 Dec 2026 04:51:52 +0000</pubDate>
+      <link>https://www.resetera.com/threads/celeste-update-1-5-beta-now-available-new-macos-apple-silicon-version-added-celeste-classic-2-more.1725620/</link>
+      <guid isPermaLink="false">1725620</guid>
+      <author>invalid@example.com (nsilvias)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>nsilvias</dc:creator>
+      <content:encoded><![CDATA[Maddy Thorson (@maddymakesgames.com) This author has chosen to make their posts visible only to people who are signed in. bsky.app]]></content:encoded>
+      <slash:comments>0</slash:comments>
+    </item>
+    <item>
+      <title>Which game(s) are you most excited about in Q1 2027?</title>
+      <pubDate>Thu, 31 Dec 2026 04:43:11 +0000</pubDate>
+      <link>https://www.resetera.com/threads/which-game-s-are-you-most-excited-about-in-q1-2027.1725191/</link>
+      <guid isPermaLink="false">1725191</guid>
+      <author>invalid@example.com (rama_)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>rama_</dc:creator>
+      <content:encoded><![CDATA[A fantastic year in gaming is almost over. It's been pretty quiet since GTA VI released in November, but 2027 ushers forth a new wave of big game releases. I've been bouncing off of games like crazy over the past month or so; nothing has seemed to stick. So I'm looking forward to some new releases to hopefully catch my interest again. What are you most looking forward to in Q1? Q1 is January 1 to March 31, so please keep it to that for this thread. I'm personally most excited to... Read more]]></content:encoded>
+      <slash:comments>186</slash:comments>
+    </item>
+    <item>
+      <title>Russia bans developer of Metro video game series as 'undesirable' weeks before new release</title>
+      <pubDate>Thu, 31 Dec 2026 04:24:54 +0000</pubDate>
+      <link>https://www.resetera.com/threads/russia-bans-developer-of-metro-video-game-series-as-undesirable-weeks-before-new-release.1725497/</link>
+      <guid isPermaLink="false">1725497</guid>
+      <author>invalid@example.com (Bishop89)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Bishop89</dc:creator>
+      <content:encoded><![CDATA[https://www.reddit.com/r/Games/comments/1ywqr9z/russia_bans_developer_of_metro_video_game_series/ Russia has declared 4A Games, the developer of the Metro video game series, an "undesirable" organisation, exposing anyone who takes part in or funds its work to possible prosecution. The Prosecutor General's Office made the designation on 17 December, and the Justice Ministry has since added 4A Games Limited to its register of "undesirable" groups, independent news outlet Mediazona... Click to expand... Click to shrink... Read more]]></content:encoded>
+      <slash:comments>16</slash:comments>
+    </item>
+    <item>
+      <title>Project 2794 - a mod for the original Marathon that aims to be full asset replacement to bring it's art style into parity with Marathon (2026)</title>
+      <pubDate>Thu, 31 Dec 2026 04:02:26 +0000</pubDate>
+      <link>https://www.resetera.com/threads/project-2794-a-mod-for-the-original-marathon-that-aims-to-be-full-asset-replacement-to-bring-its-art-style-into-parity-with-marathon-2026.1725560/</link>
+      <guid isPermaLink="false">1725560</guid>
+      <author>invalid@example.com (Kalentan)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Kalentan</dc:creator>
+      <content:encoded><![CDATA[View: https://bsky.app/profile/striderau.bsky.social/post/3n547vwlwv22h View: https://bsky.app/profile/striderau.bsky.social/post/3mrjbltgkws27 View: https://bsky.app/profile/striderau.bsky.social/post/3n4gsigqcsc2e View: https://bsky.app/profile/striderau.bsky.social/post/3mjbhvmgyjs2g This is such a cool idea. They plan to redo all the assets, including music and sounds... And they are expressively very much Anti-AI in any step of the process, including coding. Still likely going to... Read more]]></content:encoded>
+      <slash:comments>11</slash:comments>
+    </item>
+    <item>
+      <title>2027 Gaming Predictions</title>
+      <pubDate>Thu, 31 Dec 2026 03:49:32 +0000</pubDate>
+      <link>https://www.resetera.com/threads/2027-gaming-predictions.1725557/</link>
+      <guid isPermaLink="false">1725557</guid>
+      <author>invalid@example.com (SeanMN)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>SeanMN</dc:creator>
+      <content:encoded><![CDATA[Creating a general thread for 2027 gaming predictions. The prior years thread: https://www.resetera.com/threads/call-your-shot-your-bold-2026-gaming-predictions.1375483/ Here's my 2027 Gaming Prediction - trying to be somewhat positive (not predicting layoffs or closures, etc.): Xbox will take steps to move away from Unreal Engine. Bethesda has idtech and Creation, Activision has the COD engine, Blizzard has their own tech, Forza has its own tech - they have enough internal... Read more]]></content:encoded>
+      <slash:comments>26</slash:comments>
+    </item>
+    <item>
+      <title>PlayStation Plus Monthly Games for January 2027: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter</title>
+      <pubDate>Thu, 31 Dec 2026 02:07:11 +0000</pubDate>
+      <link>https://www.resetera.com/threads/playstation-plus-monthly-games-for-january-2027-ghost-of-y%C5%8Dtei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter.1725494/</link>
+      <guid isPermaLink="false">1725494</guid>
+      <author>invalid@example.com (Bishop89)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Bishop89</dc:creator>
+      <content:encoded><![CDATA[psblog The PlayStation Plus version of Ghost of Yōtei Legends is a standalone experience that does not include the base Ghost of Yōtei game. Click to expand... Click to shrink...]]></content:encoded>
+      <slash:comments>20</slash:comments>
+    </item>
+    <item>
+      <title>Eurogamer - The 50 best games of 2026</title>
+      <pubDate>Thu, 31 Dec 2026 02:02:32 +0000</pubDate>
+      <link>https://www.resetera.com/threads/eurogamer-the-50-best-games-of-2026.1725158/</link>
+      <guid isPermaLink="false">1725158</guid>
+      <author>invalid@example.com (Truno)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>Truno</dc:creator>
+      <content:encoded><![CDATA[https://www.eurogamer.net/the-50-best-games-of-2026-ranked Full top 50: Spoiler 50 - Romeo is a Deadman 49 - Fields of Mistria 48 - Star Fox 47 - Esoteric Ebb 46 - Nivalis Nights 45 - Valor Mortis 44 - Tomodachi Life: Living the Dream 43 - Silver Pines 42 - Lego Batman: Legacy of the Dark Knight 41 - Yoshi and the Mysterious Book 40 - Reanimal 39 - Path of Exile 2 38 - Saros 37 - Vholume 36 - Star Wars Zero Company 35 - Warhammer 40,000: Dawn of War 4 34 - Nioh 3 33 - Mixtape 32 -... Read more]]></content:encoded>
+      <slash:comments>129</slash:comments>
+    </item>
+    <item>
+      <title>It's kinda nuts how crazy CRTs have gotten in the used market.</title>
+      <pubDate>Thu, 31 Dec 2026 01:01:53 +0000</pubDate>
+      <link>https://www.resetera.com/threads/its-kinda-nuts-how-crazy-crts-have-gotten-in-the-used-market.1725209/</link>
+      <guid isPermaLink="false">1725209</guid>
+      <author>invalid@example.com (entremet)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>entremet</dc:creator>
+      <content:encoded><![CDATA[I'm fond of these things. I have two. A consumer Wega set and Sony BVM I got on Facebook Marketplace around a decade ago for 250. I've been using mine more with the recent Analogue Pocket update. Pretty fun playing a lot of arcade cores on it with a CRT. Gives arcade vibes. I check Marketplace today and even tiny PVMs are close to 800. Consumer sets, especially Sony ones, are pretty pricey. I found my Wega on the street! You can still find stuff on the street but it's a crapshoot. They... Read more]]></content:encoded>
+      <slash:comments>119</slash:comments>
+    </item>
+    <item>
+      <title>Racism in Path of Exile 2 [Light Spoilers]</title>
+      <pubDate>Thu, 31 Dec 2026 00:50:17 +0000</pubDate>
+      <link>https://www.resetera.com/threads/racism-in-path-of-exile-2-light-spoilers.1725386/</link>
+      <guid isPermaLink="false">1725386</guid>
+      <author>invalid@example.com (AtlanticDiva)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>AtlanticDiva</dc:creator>
+      <content:encoded><![CDATA[So I've been getting into PoE2 the last few days since it came out on PS5. Picked the Sorceress as my starting class, really enjoyed Act 1, then got to Act 2 and started to get a bit of a weird vibe about the Orientalist depiction of the Maraketh. It felt like the game was relying a bit on tired stereotypes about the Middle East, but I at least got the sense that the Maraketh were being fleshed out and explored with some depth. Based on this act alone, I would have been willing to give the... Read more]]></content:encoded>
+      <slash:comments>23</slash:comments>
+    </item>
+    <item>
+      <title>Has a series revival/reboot upset you to the point you'd rather it not exist? That's Belmont's Curse for me</title>
+      <pubDate>Thu, 31 Dec 2026 00:49:40 +0000</pubDate>
+      <link>https://www.resetera.com/threads/has-a-series-revival-reboot-upset-you-to-the-point-youd-rather-it-not-exist-thats-belmonts-curse-for-me.1725233/</link>
+      <guid isPermaLink="false">1725233</guid>
+      <author>invalid@example.com (DominicanGlory)</author>
+      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
+      <dc:creator>DominicanGlory</dc:creator>
+      <content:encoded><![CDATA[The game is absolutely everything I would not want in a new Castlevania game. The art style is distracting and not very clear, camera is pulled too far back, the enemies are not deliberate rather they seem to be aggro all the time and don't have any interesting quirks/special animations. The weapons don't feel unique and the music might as well not exist. Characters were wooden cardboards and the level design was also not intrinsically Castlevania. I want Gothic Beauty, music I will listen... Read more]]></content:encoded>
+      <slash:comments>157</slash:comments>
     </item>
     <item>
       <title>Collectibles that you like in non-collectathon games</title>
@@ -183,17 +293,6 @@
       <dc:creator>amra</dc:creator>
       <content:encoded><![CDATA[In Horizon Zero Dawn there are these Metal Flowers that are scattered around the map and after collecting them, they each contained a poem about nature. After looking it up, they were real life poems over the course of history, and not created for the game. I really enjoy seeing other mediums inserted into games like this. The sequel did something similar with Dutch paintings, but I don't remember much about it.]]></content:encoded>
       <slash:comments>26</slash:comments>
-    </item>
-    <item>
-      <title>LTTP: What makes a Silent Hill game?  |  At an Opencritic rating of 80, Townfall is underrated.</title>
-      <pubDate>Wed, 30 Dec 2026 22:01:51 +0000</pubDate>
-      <link>https://www.resetera.com/threads/lttp-what-makes-a-silent-hill-game-at-an-opencritic-rating-of-80-townfall-is-underrated.1724900/</link>
-      <guid isPermaLink="false">1724900</guid>
-      <author>invalid@example.com (Robin)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Robin</dc:creator>
-      <content:encoded><![CDATA[I will start with a warning that my experience with Silent Hill to this point consists of the first three games, f, and the remake. I'm minutes away from rolling the credits and my impression of Townfall is that it's absolutely fantastic. There are some deviations from tradition, but by and large everything that I expect Silent Hill to be is here. To the point I have trouble understanding why it wasn't received quite as well as Silent Hill f, a game far more different than it's... Read more]]></content:encoded>
-      <slash:comments>91</slash:comments>
     </item>
     <item>
       <title>Shadow Tower (PS1, FROM Software)</title>
@@ -227,39 +326,6 @@
       <dc:creator>Wrexis</dc:creator>
       <content:encoded><![CDATA[I took my Steam Deck with me while I stayed with family over the holidays. I was not prepared for how badly Zero Company runs on Deck; Steamworks seems to be reporting a 26 FPS average but I kinda feel this is best case; without Frame Generation turned on, you'll get about 10-15 FPS. I know it's not Steam Verified , but damn son. This has to be one of the worst-performing games I've come across on the Deck. So here's the thing: why? It's a tactical game. XCom, Midnight Suns, these all... Read more]]></content:encoded>
       <slash:comments>46</slash:comments>
-    </item>
-    <item>
-      <title>[Digital Foundary] Base PS5 QSSR (AI upscaler) analyzed in Control Resonant, No Man’s Sky and Spider Man 2</title>
-      <pubDate>Wed, 30 Dec 2026 19:28:46 +0000</pubDate>
-      <link>https://www.resetera.com/threads/digital-foundary-base-ps5-qssr-ai-upscaler-analyzed-in-control-resonant-no-man%E2%80%99s-sky-and-spider-man-2.1724930/</link>
-      <guid isPermaLink="false">1724930</guid>
-      <author>invalid@example.com (lowhighkang_LHK)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>lowhighkang_LHK</dc:creator>
-      <content:encoded><![CDATA[Though not as effective as other AI upscalers like DLSS or PSSR - the results as shown by DF are very good for a system (base ps5) not originally designed to handle AI tools. FF7 rebirth at 60 fps would greatly benefit. Other games like Arc Raiders will receive QSSR update soon as it seems more and more games will receive support. View: https://youtu.be/bJOCy5eqIOo?is=ISxJPF3EoCzIR9TP The improvements seem pretty substantial. QSSR must be turned on in the options menu for certain games... Read more]]></content:encoded>
-      <slash:comments>87</slash:comments>
-    </item>
-    <item>
-      <title>What should Capcom learn from modern RE games? (Feedback for upcoming RE:Veronica)</title>
-      <pubDate>Wed, 30 Dec 2026 18:42:29 +0000</pubDate>
-      <link>https://www.resetera.com/threads/what-should-capcom-learn-from-modern-re-games-feedback-for-upcoming-re-veronica.1724753/</link>
-      <guid isPermaLink="false">1724753</guid>
-      <author>invalid@example.com (tasosbsbv)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>tasosbsbv</dc:creator>
-      <content:encoded><![CDATA[With Requiem almost being released for 1 year, there's been much conversation about it's shortcomings. Veronica is rumoured to be internally delayed because of RE9's feedback with more effort, supposedly, to be given to the semi open world structure and narrative of Veronica. What feedback would you personally give in order for Veronica to be a 10/10 Resident Evil game? Personal wishes: 1) Hard difficulty should be chosen from the start (An insanity type of difficulty for those who want to... Read more]]></content:encoded>
-      <slash:comments>139</slash:comments>
-    </item>
-    <item>
-      <title>I have replayed almost all of Classic Mega Man</title>
-      <pubDate>Wed, 30 Dec 2026 17:57:31 +0000</pubDate>
-      <link>https://www.resetera.com/threads/i-have-replayed-almost-all-of-classic-mega-man.1724876/</link>
-      <guid isPermaLink="false">1724876</guid>
-      <author>invalid@example.com (Uzumaki Goku)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Uzumaki Goku</dc:creator>
-      <content:encoded><![CDATA[Just finished Bass play through of Mega Man 10. Will be starting Mega Man 11 tomorrow and I'll be done. I admit I didn't do the GB games or Mega Man & Bass (why that wasn't on Legacy Collection 2 I will never know) Overall, while mechanically I prefer the X series to the Classic series, I will admit there's no game in the mainline numbered classic series that I dislike which is more than I can say for X6 and X7 which are just terrible games. So I'd say the X series has higher highs than... Read more]]></content:encoded>
-      <slash:comments>48</slash:comments>
     </item>
     <item>
       <title>Elon Musk's unnamed great AI-generated game (XAI game studio, 2026) - Review Thread</title>
@@ -350,17 +416,6 @@
       <slash:comments>29</slash:comments>
     </item>
     <item>
-      <title>Gundam Battle Operation 2 announces end of service and deploys ∀ Gundam</title>
-      <pubDate>Wed, 30 Dec 2026 04:55:19 +0000</pubDate>
-      <link>https://www.resetera.com/threads/gundam-battle-operation-2-announces-end-of-service-and-deploys-%E2%88%80-gundam.1724807/</link>
-      <guid isPermaLink="false">1724807</guid>
-      <author>invalid@example.com (Strikerrr)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Strikerrr</dc:creator>
-      <content:encoded><![CDATA[Notice Regarding End of Service We would like to inform you that the online service features for MOBILE SUIT GUNDAM BATTLE OPERATION 2, such as Clan functions and sorties across various matches, are scheduled to conclude in Spring 2027. The exact End of Service date and further details will be announced at a later date. Please note that we plan to adjust the upcoming operational schedule for the Steam version to ensure parity in the Mobile Suits... Click to expand... Click to shrink... Read more]]></content:encoded>
-      <slash:comments>12</slash:comments>
-    </item>
-    <item>
       <title>Fellow ADHD sufferers and low attention span gamers, how do you manage to game more often if time isn't an issue?</title>
       <pubDate>Wed, 30 Dec 2026 04:19:37 +0000</pubDate>
       <link>https://www.resetera.com/threads/fellow-adhd-sufferers-and-low-attention-span-gamers-how-do-you-manage-to-game-more-often-if-time-isnt-an-issue.1725029/</link>
@@ -383,17 +438,6 @@
       <slash:comments>10</slash:comments>
     </item>
     <item>
-      <title>Does anyone else find it way too difficult to keep up with what indie devs they liked are doing after a few years?</title>
-      <pubDate>Wed, 30 Dec 2026 02:37:34 +0000</pubDate>
-      <link>https://www.resetera.com/threads/does-anyone-else-find-it-way-too-difficult-to-keep-up-with-what-indie-devs-they-liked-are-doing-after-a-few-years.1724816/</link>
-      <guid isPermaLink="false">1724816</guid>
-      <author>invalid@example.com (LinguisticGoblin)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>LinguisticGoblin</dc:creator>
-      <content:encoded><![CDATA[So it's nearing the end of the year and I'm doing my annual Steam cleanup where I go through my wishlist, backlog, and any recent steam page listings from developers I follow to try keep abreast of what I've any interest in playing - and I got to thinking about how insufficient it all feels, for maybe the fourth or fifth year in a row. There's been countless indie games I've played the last twenty years since they first started to be a thing during the seventh console generation, and I've... Read more]]></content:encoded>
-      <slash:comments>34</slash:comments>
-    </item>
-    <item>
       <title>The Afterlife expansion for Guild Wars Reforged was delayed for a week, now coming out on January 20, 2027</title>
       <pubDate>Wed, 30 Dec 2026 01:27:10 +0000</pubDate>
       <link>https://www.resetera.com/threads/the-afterlife-expansion-for-guild-wars-reforged-was-delayed-for-a-week-now-coming-out-on-january-20-2027.1725008/</link>
@@ -403,50 +447,6 @@
       <dc:creator>crimsonheadGCN</dc:creator>
       <content:encoded><![CDATA[Guild Wars® Reforged - An Update on the Guild Wars Afterlife™ Release Date - Steam News Guild Wars Afterlife™ will now launch on January 20, 2027. store.steampowered.com Hello Guild Wars Reforged Fans, I'm here to tell you that we need to delay the release of Guild Wars Afterlife™ by one week, to January 20th, 2027. While we were dotting our i's and crossing our t's, one of the game ratings agencies informed us that we need to have Guild Wars Reforged re-rated before they will rate Guild Wars Afterlife. We have purchased expedited processing to make that happen ASAP, but with... Click to…]]></content:encoded>
       <slash:comments>2</slash:comments>
-    </item>
-    <item>
-      <title>Do You Have Any Retroactive or LTTP GotYs (Didn't Get to Something Until After Awards Season)?</title>
-      <pubDate>Tue, 29 Dec 2026 23:48:53 +0000</pubDate>
-      <link>https://www.resetera.com/threads/do-you-have-any-retroactive-or-lttp-gotys-didnt-get-to-something-until-after-awards-season.1724897/</link>
-      <guid isPermaLink="false">1724897</guid>
-      <author>invalid@example.com (Derbel McDillet)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Derbel McDillet</dc:creator>
-      <content:encoded><![CDATA[2023 didn't really do it for me at all. Wasn't into any of the major contenders. The following year there was that Best Buy glitch that had Street Fighter VI + Year 1 for $20, so even though I wasn't super into the demo, I bought it and learned and yeah, that became my retroactive GotY in 2023. Fighting Marisa with Juri is some of the most fun I've had. I didn't get my Series S until 2022, so Forza Horizon 5... Read more]]></content:encoded>
-      <slash:comments>5</slash:comments>
-    </item>
-    <item>
-      <title>"Toymaker: Threads of Joy" is a toy-crafting game similar in style to Dressmaker; coming to Steam on January 18, 2027; demo currently available</title>
-      <pubDate>Tue, 29 Dec 2026 21:47:13 +0000</pubDate>
-      <link>https://www.resetera.com/threads/toymaker-threads-of-joy-is-a-toy-crafting-game-similar-in-style-to-dressmaker-coming-to-steam-on-january-18-2027-demo-currently-available.1724933/</link>
-      <guid isPermaLink="false">1724933</guid>
-      <author>invalid@example.com (crimsonheadGCN)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>crimsonheadGCN</dc:creator>
-      <content:encoded><![CDATA[View: https://store.steampowered.com/app/2968270/Toymaker_Threads_of_Joy/ I found this earlier through Steam Discovery Queue. It looks to have a similar style to Dressmaker.]]></content:encoded>
-      <slash:comments>3</slash:comments>
-    </item>
-    <item>
-      <title>"Glory To The Heroes" is an Ukrainian PvPvE mil-sim based on the Russian invasion, released on Steam Early Access in October and running on UE 6</title>
-      <pubDate>Tue, 29 Dec 2026 21:02:21 +0000</pubDate>
-      <link>https://www.resetera.com/threads/glory-to-the-heroes-is-an-ukrainian-pvpve-mil-sim-based-on-the-russian-invasion-released-on-steam-early-access-in-october-and-running-on-ue-6.1724873/</link>
-      <guid isPermaLink="false">1724873</guid>
-      <author>invalid@example.com (crimsonheadGCN)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>crimsonheadGCN</dc:creator>
-      <content:encoded><![CDATA[View: https://store.steampowered.com/app/2239670/Glory_To_The_Heroes/ A patch from earlier in the month said that the game is now running on Unreal Engine 6: Glory To The Heroes™ - Update - Patch 0.2.7 - Steam News The game now runs on UE6. Update adds a new night mode, new weapons, thermal and night optics, a new progression and meta layer, a reworked movement store.steampowered.com I thought UE6 won't be available till next year, but according to the developers it's available from the open source repo: It's publicly available for around a year from Epic Games UE open source repo, for…]]></content:encoded>
-      <slash:comments>6</slash:comments>
-    </item>
-    <item>
-      <title>"Yu-Gi-Oh Duelist of the Roses Expanded" Fan Made Update to original YGO Classic</title>
-      <pubDate>Tue, 29 Dec 2026 15:59:00 +0000</pubDate>
-      <link>https://www.resetera.com/threads/yu-gi-oh-duelist-of-the-roses-expanded-fan-made-update-to-original-ygo-classic.1724666/</link>
-      <guid isPermaLink="false">1724666</guid>
-      <author>invalid@example.com (Fj0823)</author>
-      <category domain="https://www.resetera.com/forums/gaming-forum.7/"><![CDATA[Gaming Forum]]></category>
-      <dc:creator>Fj0823</dc:creator>
-      <content:encoded><![CDATA[View: https://youtu.be/1AZWReol0S8?si=Tat5e52M87BCTA3y Online Play Free For All sounds insane. Plus adding whole models for newer generation monsters was probably a ton of work]]></content:encoded>
-      <slash:comments>6</slash:comments>
     </item>
   </channel>
 </rss>
